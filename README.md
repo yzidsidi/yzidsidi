@@ -19,6 +19,6 @@ One-page write-ups of both: [case-studies](https://github.com/yzidsidi/case-stud
 
 MSc Global Finance (Distinction) · CFA Level I candidate (Feb 2027) · Bloomberg Market Concepts
 
-Relocating to Paris / Luxembourg and open to market data, reference data and risk roles.
+Based in London and open to market data, reference data and risk roles in London, Paris, Luxembourg or Switzerland.
 
 [LinkedIn](https://www.linkedin.com/in/yassine-zouhair-idsidi-626571180/)
